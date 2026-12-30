@@ -1,0 +1,8 @@
+# Built by install.ps1
+*.exe
+*.pdb
+
+# Editors
+.idea/
+.vs/
+.vscode/
