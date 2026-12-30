@@ -2,6 +2,8 @@
 
 Press Enter in Windows Terminal and the whole window hops up and slams back down.
 
+![A Windows Terminal window hopping up and slamming down each time Enter is pressed](media/slam.gif)
+
 It works in every shell (PowerShell, Git Bash, WSL and so on) because it watches the Windows Terminal window, not the shell inside it.
 
 ## Install
